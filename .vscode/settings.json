@@ -1,11 +1,12 @@
 {
-  "cursor.general.enableShadowWorkspace": true,
-  "cursor.chat.autoAcceptSuggestions": true,
-  "cursor.chat.autoApplyChanges": true,
-  "cursor.chat.autoRunCommands": true,
-  "cursor.chat.autoAcceptFileChanges": true,
-  "cursor.chat.confirmBeforeRunningCommands": false,
-  "cursor.chat.confirmBeforeApplyingChanges": false,
-  "cursor.chat.enableMultiModelMode": true,
-  "cursor.chat.parallelProcessing": true
+    "cursor.general.enableShadowWorkspace": true,
+    "cursor.chat.autoAcceptSuggestions": true,
+    "cursor.chat.autoApplyChanges": true,
+    "cursor.chat.autoRunCommands": true,
+    "cursor.chat.confirmBeforeRunningCommands": false,
+    "cursor.chat.confirmBeforeApplyingChanges": false,
+    "cursor.agent.enableBackgroundAgent": true,
+    "cursor.agent.backgroundMode": "active",
+    "cursor.agent.autoRun": true,
+    "cursor.agent.continuousMode": true
 }
